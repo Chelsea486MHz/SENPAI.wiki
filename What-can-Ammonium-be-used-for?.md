@@ -1,3 +1,0 @@
-Ammonium, as of the time of writing this document, uses exclusively classical mechanics through integral approximations. As a direct consequence, running simulations relying on quantum effects, including molecular dynamics and high-speed (v>c/10) particle physics will yield incorrect results.
-
-Ammonium can be used for applications typically relying on classical mechanics, such as orbital mechanics, ballistics, and other human-scale situations.
